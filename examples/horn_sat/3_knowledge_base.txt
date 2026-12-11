@@ -1,0 +1,9 @@
+# База знаний: может ли робот выполнить задание
+-> battery
+-> wheels
+-> camera
+battery, wheels -> move
+battery, camera -> see
+move, see -> navigate
+navigate, map -> deliver
+-> map

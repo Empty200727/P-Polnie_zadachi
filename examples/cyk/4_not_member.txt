@@ -1,0 +1,6 @@
+# Слово не из языка a^n b^n
+S -> A T | A B
+T -> S B
+A -> a
+B -> b
+word = aabbb

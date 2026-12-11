@@ -1,0 +1,6 @@
+# Невыполнимая формула (выводится цель)
+-> rain
+rain -> wet
+wet -> slippery
+rain, cold -> snow
+slippery, wet ->

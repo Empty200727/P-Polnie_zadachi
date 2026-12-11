@@ -1,0 +1,10 @@
+# Перенос в старший разряд полного сумматора
+a = 1
+b = 0
+cin = 1
+ab = AND a b
+axb1 = OR a b
+nab = NAND a b
+axb = AND axb1 nab
+c2 = AND axb cin
+cout = OR ab c2

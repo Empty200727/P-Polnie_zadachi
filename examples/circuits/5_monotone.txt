@@ -1,0 +1,10 @@
+# Монотонная схема (только AND и OR)
+x1 = 1
+x2 = 0
+x3 = 0
+x4 = 1
+g1 = OR x1 x2
+g2 = AND x3 x4
+g3 = OR g2 x2
+g4 = AND g1 x4
+g5 = OR g3 g4

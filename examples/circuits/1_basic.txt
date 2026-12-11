@@ -1,0 +1,9 @@
+# Схема из 8 гейтов
+x1 = 1
+x2 = 0
+x3 = 1
+g1 = AND x1 x2
+g2 = NOT g1
+g3 = OR g2 x3
+g4 = NAND g3 x1
+g5 = NOR g4 x2

@@ -1,0 +1,8 @@
+# Исключающее ИЛИ через AND, OR, NOT
+a = 1
+b = 1
+na = NOT a
+nb = NOT b
+t1 = AND a nb
+t2 = AND na b
+xor = OR t1 t2
